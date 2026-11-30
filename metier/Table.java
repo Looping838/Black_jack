@@ -25,10 +25,15 @@ public class Table
     public Joueur   getJoueur   () { return this.joueur   ; }
     public Pioche   getPioche   () { return this.pioche   ; }
 
-    public void     ajouterJoueur ( Joueur j ) 
+    public void ajouterJoueur ( Joueur j )
     { 
         this.ensJoueurs[nbJoueur] = j ;
         this.nbJoueur ++ ;
+    }
+
+    public void piocherCarte ( Personne p )
+    {
+        p.ajouterCarte( pioche.depiler() ) ;
     }
 
     public void distribuer ()

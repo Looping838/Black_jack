@@ -60,6 +60,7 @@ public class Pioche
 
     public void initialiserPioche () 
     {
+        this.comptPioche = 0 ;
         this.creerPioche();
         this.melanger   ();
     }
